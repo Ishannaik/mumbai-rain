@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-06T10:14:08Z",
+  "generated_at": "2026-12-06T19:13:27Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
     "model": "public/model.json"
   },
   "collection": {
-    "n_rows": 23064,
-    "n_labelled": 11353,
+    "n_rows": 23088,
+    "n_labelled": 11377,
     "n_pending": 11711,
     "n_rain": 1762,
-    "base_rate": 0.1552,
-    "n_runs": 961,
+    "base_rate": 0.1549,
+    "n_runs": 962,
     "first_issued": "2026-06-25T15:00",
-    "last_issued": "2026-12-06T10:00",
-    "hours_since_last_issue": 0.24,
+    "last_issued": "2026-12-06T19:00",
+    "hours_since_last_issue": 0.22,
     "stale_level": "ok",
-    "gap_count_gt_1h": 694,
+    "gap_count_gt_1h": 695,
     "max_gap_h": 511.0,
-    "unique_valid": 2979
+    "unique_valid": 2987
   },
   "model": {
     "type": "logistic",
@@ -38,29 +38,29 @@
     ]
   },
   "eval": {
-    "n_labelled": 11353,
+    "n_labelled": 11377,
     "min_rows": 200,
     "ready": true,
     "holdout": {
-      "n_train": 9082,
-      "n_test": 2271,
-      "base_rate_train": 0.1936,
+      "n_train": 9101,
+      "n_test": 2276,
+      "base_rate_train": 0.1932,
       "rain_mm_threshold": 0.3,
       "brier": {
         "model": 0.0021,
         "raw": 0.0145,
-        "clim": 0.0385,
+        "clim": 0.0384,
         "stored_model": 0.0022
       },
       "bss": {
         "model_vs_raw": 0.8535,
-        "model_vs_clim": 0.9448
+        "model_vs_clim": 0.9447
       },
       "raw_contingency": {
         "tp": 0,
         "fp": 29,
         "fn": 4,
-        "tn": 2238,
+        "tn": 2243,
         "pod": 0.0,
         "far": 1.0,
         "csi": 0.0,
@@ -71,7 +71,7 @@
         "tp": 0,
         "fp": 0,
         "fn": 4,
-        "tn": 2267,
+        "tn": 2272,
         "pod": 0.0,
         "far": null,
         "csi": 0.0,
@@ -88,12 +88,12 @@
     "tp": 1272,
     "fp": 2692,
     "fn": 490,
-    "tn": 6899,
+    "tn": 6923,
     "pod": 0.7219,
     "far": 0.6791,
     "csi": 0.2856,
     "bias": 2.2497,
-    "accuracy": 0.7197
+    "accuracy": 0.7203
   },
   "thresholds": {
     "rain_mm": 0.3,
