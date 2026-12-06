@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:37:37Z",
+  "generated_at": "2026-12-06T08:59:58Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
@@ -14,8 +14,8 @@
     "n_runs": 960,
     "first_issued": "2026-06-25T15:00",
     "last_issued": "2026-12-06T01:00",
-    "hours_since_last_issue": 0.63,
-    "stale_level": "ok",
+    "hours_since_last_issue": 8.0,
+    "stale_level": "warn",
     "gap_count_gt_1h": 693,
     "max_gap_h": 511.0,
     "unique_valid": 2971
