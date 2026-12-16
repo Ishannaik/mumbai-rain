@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:28:26Z",
+  "generated_at": "2026-12-16T12:35:39Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
@@ -14,20 +14,20 @@
     "n_runs": 978,
     "first_issued": "2026-06-25T15:00",
     "last_issued": "2026-12-16T06:00",
-    "hours_since_last_issue": 0.47,
-    "stale_level": "ok",
+    "hours_since_last_issue": 6.59,
+    "stale_level": "warn",
     "gap_count_gt_1h": 711,
     "max_gap_h": 511.0,
     "unique_valid": 3132
   },
   "model": {
     "type": "logistic",
-    "trained_at": "2026-12-14T15:54:04Z",
+    "trained_at": "2026-12-16T12:35:38Z",
     "stored_brier": 0.0018,
     "stored_raw_brier": 0.0125,
-    "stored_clim_brier": 0.0372,
-    "n_train": 9248,
-    "n_test": 2312,
+    "stored_clim_brier": 0.0371,
+    "n_train": 9257,
+    "n_test": 2315,
     "features": [
       "fc_bestmatch_mm",
       "fc_ecmwf_mm",
