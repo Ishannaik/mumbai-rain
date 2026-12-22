@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-22T16:38:54Z",
+  "generated_at": "2026-12-22T21:52:49Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
     "model": "public/model.json"
   },
   "collection": {
-    "n_rows": 24096,
-    "n_labelled": 11851,
-    "n_pending": 12245,
+    "n_rows": 24120,
+    "n_labelled": 11858,
+    "n_pending": 12262,
     "n_rain": 1762,
-    "base_rate": 0.1487,
-    "n_runs": 1004,
+    "base_rate": 0.1486,
+    "n_runs": 1005,
     "first_issued": "2026-06-25T15:00",
-    "last_issued": "2026-12-22T16:00",
-    "hours_since_last_issue": 0.65,
+    "last_issued": "2026-12-22T21:00",
+    "hours_since_last_issue": 0.88,
     "stale_level": "ok",
-    "gap_count_gt_1h": 737,
+    "gap_count_gt_1h": 738,
     "max_gap_h": 511.0,
-    "unique_valid": 3259
+    "unique_valid": 3262
   },
   "model": {
     "type": "logistic",
@@ -38,18 +38,18 @@
     ]
   },
   "eval": {
-    "n_labelled": 11851,
+    "n_labelled": 11858,
     "min_rows": 200,
     "ready": true,
     "holdout": {
-      "n_train": 9480,
-      "n_test": 2371,
-      "base_rate_train": 0.1854,
+      "n_train": 9486,
+      "n_test": 2372,
+      "base_rate_train": 0.1853,
       "rain_mm_threshold": 0.3,
       "brier": {
         "model": 0.0016,
         "raw": 0.0093,
-        "clim": 0.0355,
+        "clim": 0.0354,
         "stored_model": 0.0017
       },
       "bss": {
@@ -60,7 +60,7 @@
         "tp": 0,
         "fp": 18,
         "fn": 4,
-        "tn": 2349,
+        "tn": 2350,
         "pod": 0.0,
         "far": 1.0,
         "csi": 0.0,
@@ -71,7 +71,7 @@
         "tp": 0,
         "fp": 0,
         "fn": 4,
-        "tn": 2367,
+        "tn": 2368,
         "pod": 0.0,
         "far": null,
         "csi": 0.0,
@@ -88,12 +88,12 @@
     "tp": 1272,
     "fp": 2692,
     "fn": 490,
-    "tn": 7397,
+    "tn": 7404,
     "pod": 0.7219,
     "far": 0.6791,
     "csi": 0.2856,
     "bias": 2.2497,
-    "accuracy": 0.7315
+    "accuracy": 0.7317
   },
   "thresholds": {
     "rain_mm": 0.3,
