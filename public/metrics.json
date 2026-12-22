@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-22T07:39:36Z",
+  "generated_at": "2026-12-22T08:44:57Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
     "model": "public/model.json"
   },
   "collection": {
-    "n_rows": 24048,
-    "n_labelled": 11828,
-    "n_pending": 12220,
+    "n_rows": 24072,
+    "n_labelled": 11835,
+    "n_pending": 12237,
     "n_rain": 1762,
-    "base_rate": 0.149,
-    "n_runs": 1002,
+    "base_rate": 0.1489,
+    "n_runs": 1003,
     "first_issued": "2026-06-25T15:00",
-    "last_issued": "2026-12-22T01:00",
-    "hours_since_last_issue": 6.66,
-    "stale_level": "warn",
-    "gap_count_gt_1h": 735,
+    "last_issued": "2026-12-22T08:00",
+    "hours_since_last_issue": 0.75,
+    "stale_level": "ok",
+    "gap_count_gt_1h": 736,
     "max_gap_h": 511.0,
-    "unique_valid": 3244
+    "unique_valid": 3251
   },
   "model": {
     "type": "logistic",
@@ -38,18 +38,18 @@
     ]
   },
   "eval": {
-    "n_labelled": 11828,
+    "n_labelled": 11835,
     "min_rows": 200,
     "ready": true,
     "holdout": {
-      "n_train": 9462,
-      "n_test": 2366,
-      "base_rate_train": 0.1858,
+      "n_train": 9468,
+      "n_test": 2367,
+      "base_rate_train": 0.1857,
       "rain_mm_threshold": 0.3,
       "brier": {
         "model": 0.0016,
         "raw": 0.0093,
-        "clim": 0.0356,
+        "clim": 0.0355,
         "stored_model": 0.0017
       },
       "bss": {
@@ -60,7 +60,7 @@
         "tp": 0,
         "fp": 18,
         "fn": 4,
-        "tn": 2344,
+        "tn": 2345,
         "pod": 0.0,
         "far": 1.0,
         "csi": 0.0,
@@ -71,7 +71,7 @@
         "tp": 0,
         "fp": 0,
         "fn": 4,
-        "tn": 2362,
+        "tn": 2363,
         "pod": 0.0,
         "far": null,
         "csi": 0.0,
@@ -88,12 +88,12 @@
     "tp": 1272,
     "fp": 2692,
     "fn": 490,
-    "tn": 7374,
+    "tn": 7381,
     "pod": 0.7219,
     "far": 0.6791,
     "csi": 0.2856,
     "bias": 2.2497,
-    "accuracy": 0.731
+    "accuracy": 0.7311
   },
   "thresholds": {
     "rain_mm": 0.3,
