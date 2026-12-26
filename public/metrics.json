@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-26T07:27:43Z",
+  "generated_at": "2026-12-26T12:51:03Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
     "model": "public/model.json"
   },
   "collection": {
-    "n_rows": 24432,
-    "n_labelled": 12002,
-    "n_pending": 12430,
+    "n_rows": 24456,
+    "n_labelled": 12024,
+    "n_pending": 12432,
     "n_rain": 1762,
-    "base_rate": 0.1468,
-    "n_runs": 1018,
+    "base_rate": 0.1465,
+    "n_runs": 1019,
     "first_issued": "2026-06-25T15:00",
-    "last_issued": "2026-12-26T05:00",
-    "hours_since_last_issue": 2.46,
+    "last_issued": "2026-12-26T12:00",
+    "hours_since_last_issue": 0.85,
     "stale_level": "ok",
-    "gap_count_gt_1h": 751,
+    "gap_count_gt_1h": 752,
     "max_gap_h": 511.0,
-    "unique_valid": 3332
+    "unique_valid": 3339
   },
   "model": {
     "type": "logistic",
@@ -38,40 +38,40 @@
     ]
   },
   "eval": {
-    "n_labelled": 12002,
+    "n_labelled": 12024,
     "min_rows": 200,
     "ready": true,
     "holdout": {
-      "n_train": 9601,
-      "n_test": 2401,
-      "base_rate_train": 0.1831,
+      "n_train": 9619,
+      "n_test": 2405,
+      "base_rate_train": 0.1828,
       "rain_mm_threshold": 0.3,
       "brier": {
         "model": 0.0015,
-        "raw": 0.0092,
-        "clim": 0.0346,
+        "raw": 0.0079,
+        "clim": 0.0345,
         "stored_model": 0.0015
       },
       "bss": {
-        "model_vs_raw": 0.8315,
+        "model_vs_raw": 0.8048,
         "model_vs_clim": 0.9553
       },
       "raw_contingency": {
         "tp": 0,
-        "fp": 18,
+        "fp": 15,
         "fn": 4,
-        "tn": 2379,
+        "tn": 2386,
         "pod": 0.0,
         "far": 1.0,
         "csi": 0.0,
-        "bias": 4.5,
-        "accuracy": 0.9908
+        "bias": 3.75,
+        "accuracy": 0.9921
       },
       "model_contingency_p05": {
         "tp": 0,
         "fp": 0,
         "fn": 4,
-        "tn": 2397,
+        "tn": 2401,
         "pod": 0.0,
         "far": null,
         "csi": 0.0,
@@ -88,12 +88,12 @@
     "tp": 1272,
     "fp": 2692,
     "fn": 490,
-    "tn": 7548,
+    "tn": 7570,
     "pod": 0.7219,
     "far": 0.6791,
     "csi": 0.2856,
     "bias": 2.2497,
-    "accuracy": 0.7349
+    "accuracy": 0.7354
   },
   "thresholds": {
     "rain_mm": 0.3,
