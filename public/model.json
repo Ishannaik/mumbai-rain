@@ -9,27 +9,27 @@
     "recent_rain_mm"
   ],
   "weights": [
-    0.261845,
-    0.699851,
-    0.146664,
-    -0.374319,
-    -0.900285,
-    0.069627
+    0.26512,
+    0.697064,
+    0.146977,
+    -0.374006,
+    -0.902928,
+    0.069408
   ],
-  "intercept": -14.64459,
-  "trained_at": "2026-12-27T07:26:41Z",
-  "n_train": 9639,
-  "n_test": 2410,
+  "intercept": -14.671117,
+  "trained_at": "2026-12-28T08:23:18Z",
+  "n_train": 9692,
+  "n_test": 2424,
   "brier": 0.0015,
-  "raw_brier": 0.0079,
-  "clim_brier": 0.0343,
+  "raw_brier": 0.007,
+  "clim_brier": 0.034,
   "champion_brier": 0.0015,
   "cv_folds": 3,
   "cv_purge_hours": 6,
   "cv_bss_vs_raw": [
-    0.7786,
-    0.617,
-    0.854
+    0.7693,
+    0.6542,
+    0.8361
   ],
-  "cv_bss_median": 0.7786
+  "cv_bss_median": 0.7693
 }
