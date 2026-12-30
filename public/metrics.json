@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-29T18:44:53Z",
+  "generated_at": "2026-12-30T00:26:35Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
     "model": "public/model.json"
   },
   "collection": {
-    "n_rows": 24744,
+    "n_rows": 24768,
     "n_labelled": 12170,
-    "n_pending": 12574,
+    "n_pending": 12598,
     "n_rain": 1762,
     "base_rate": 0.1448,
-    "n_runs": 1031,
+    "n_runs": 1032,
     "first_issued": "2026-06-25T15:00",
-    "last_issued": "2026-12-29T18:00",
-    "hours_since_last_issue": 0.75,
+    "last_issued": "2026-12-30T00:00",
+    "hours_since_last_issue": 0.44,
     "stale_level": "ok",
-    "gap_count_gt_1h": 764,
+    "gap_count_gt_1h": 765,
     "max_gap_h": 511.0,
     "unique_valid": 3403
   },
