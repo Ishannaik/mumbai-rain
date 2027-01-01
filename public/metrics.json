@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T16:37:27Z",
+  "generated_at": "2027-01-01T22:39:56Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
     "model": "public/model.json"
   },
   "collection": {
-    "n_rows": 24984,
-    "n_labelled": 12270,
-    "n_pending": 12714,
+    "n_rows": 25008,
+    "n_labelled": 12276,
+    "n_pending": 12732,
     "n_rain": 1762,
-    "base_rate": 0.1436,
-    "n_runs": 1041,
+    "base_rate": 0.1435,
+    "n_runs": 1042,
     "first_issued": "2026-06-25T15:00",
-    "last_issued": "2027-01-01T16:00",
-    "hours_since_last_issue": 0.62,
+    "last_issued": "2027-01-01T22:00",
+    "hours_since_last_issue": 0.67,
     "stale_level": "ok",
-    "gap_count_gt_1h": 774,
+    "gap_count_gt_1h": 775,
     "max_gap_h": 511.0,
-    "unique_valid": 3458
+    "unique_valid": 3460
   },
   "model": {
     "type": "logistic",
@@ -38,13 +38,13 @@
     ]
   },
   "eval": {
-    "n_labelled": 12270,
+    "n_labelled": 12276,
     "min_rows": 200,
     "ready": true,
     "holdout": {
-      "n_train": 9816,
-      "n_test": 2454,
-      "base_rate_train": 0.1791,
+      "n_train": 9820,
+      "n_test": 2456,
+      "base_rate_train": 0.179,
       "rain_mm_threshold": 0.3,
       "brier": {
         "model": 0.0015,
@@ -60,7 +60,7 @@
         "tp": 0,
         "fp": 13,
         "fn": 4,
-        "tn": 2437,
+        "tn": 2439,
         "pod": 0.0,
         "far": 1.0,
         "csi": 0.0,
@@ -71,7 +71,7 @@
         "tp": 0,
         "fp": 0,
         "fn": 4,
-        "tn": 2450,
+        "tn": 2452,
         "pod": 0.0,
         "far": null,
         "csi": 0.0,
@@ -88,12 +88,12 @@
     "tp": 1272,
     "fp": 2692,
     "fn": 490,
-    "tn": 7816,
+    "tn": 7822,
     "pod": 0.7219,
     "far": 0.6791,
     "csi": 0.2856,
     "bias": 2.2497,
-    "accuracy": 0.7407
+    "accuracy": 0.7408
   },
   "thresholds": {
     "rain_mm": 0.3,
