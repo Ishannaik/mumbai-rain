@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T22:39:56Z",
+  "generated_at": "2027-01-02T03:20:38Z",
   "site": "https://rain.ishannaik.com",
   "paths": {
     "log": "data/log.csv",
     "model": "public/model.json"
   },
   "collection": {
-    "n_rows": 25008,
-    "n_labelled": 12276,
-    "n_pending": 12732,
+    "n_rows": 25032,
+    "n_labelled": 12281,
+    "n_pending": 12751,
     "n_rain": 1762,
     "base_rate": 0.1435,
-    "n_runs": 1042,
+    "n_runs": 1043,
     "first_issued": "2026-06-25T15:00",
-    "last_issued": "2027-01-01T22:00",
-    "hours_since_last_issue": 0.67,
+    "last_issued": "2027-01-02T03:00",
+    "hours_since_last_issue": 0.34,
     "stale_level": "ok",
-    "gap_count_gt_1h": 775,
+    "gap_count_gt_1h": 776,
     "max_gap_h": 511.0,
-    "unique_valid": 3460
+    "unique_valid": 3465
   },
   "model": {
     "type": "logistic",
@@ -38,13 +38,13 @@
     ]
   },
   "eval": {
-    "n_labelled": 12276,
+    "n_labelled": 12281,
     "min_rows": 200,
     "ready": true,
     "holdout": {
-      "n_train": 9820,
-      "n_test": 2456,
-      "base_rate_train": 0.179,
+      "n_train": 9824,
+      "n_test": 2457,
+      "base_rate_train": 0.1789,
       "rain_mm_threshold": 0.3,
       "brier": {
         "model": 0.0015,
@@ -54,13 +54,13 @@
       },
       "bss": {
         "model_vs_raw": 0.7856,
-        "model_vs_clim": 0.9552
+        "model_vs_clim": 0.9551
       },
       "raw_contingency": {
         "tp": 0,
         "fp": 13,
         "fn": 4,
-        "tn": 2439,
+        "tn": 2440,
         "pod": 0.0,
         "far": 1.0,
         "csi": 0.0,
@@ -71,7 +71,7 @@
         "tp": 0,
         "fp": 0,
         "fn": 4,
-        "tn": 2452,
+        "tn": 2453,
         "pod": 0.0,
         "far": null,
         "csi": 0.0,
@@ -88,12 +88,12 @@
     "tp": 1272,
     "fp": 2692,
     "fn": 490,
-    "tn": 7822,
+    "tn": 7827,
     "pod": 0.7219,
     "far": 0.6791,
     "csi": 0.2856,
     "bias": 2.2497,
-    "accuracy": 0.7408
+    "accuracy": 0.7409
   },
   "thresholds": {
     "rain_mm": 0.3,
